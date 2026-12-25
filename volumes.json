@@ -1,0 +1,11 @@
+{
+  "volumes": [
+    "dragonfly-history",
+    "dragonfly-history-2",
+    "dragonfly-history-3"
+  ],
+  "active": "dragonfly-history",
+  "next": "dragonfly-history-2",
+  "after_next": "dragonfly-history-3",
+  "limit_bytes": 1000000000
+}

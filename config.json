@@ -1,0 +1,12 @@
+{
+  "project": "Dragonfly History",
+  "discipline": "History",
+  "volume": 3,
+  "repository": "dragonfly-history-3",
+  "previous_volume": "dragonfly-history-2",
+  "active_until_full": "dragonfly-history",
+  "next_volume": "dragonfly-history-2",
+  "after_next_volume": "dragonfly-history-3",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
